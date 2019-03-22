@@ -44,6 +44,4 @@ MouseDown sequence looks like this:
 - After some update, these appeared:
   `warning MSB3277: Found conflicts between different versions of "System.IO.Compression" that could not be resolved.`
   Commenting out the redirect in the .proj file fixed that... shouldn't have.
-
-# Midi Loopback
-If you are using a DAW on the same machine as this app, you need a virtual midi loopback. [loopMIDI](http://www.tobias-erichsen.de/software/loopmidi.html) works well with [Reaper](https://www.reaper.fm/) for me. 
+  
