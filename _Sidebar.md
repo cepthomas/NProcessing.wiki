@@ -2,4 +2,5 @@
 * [General Script Syntax](ScriptSyntax)
 * [API for Processing](ScriptApiProcessing)
 * [Porting Processing Scripts](Porting)
+* [App-specific Stuff](Custom)
 * [Misc Tech Notes](Notes)
