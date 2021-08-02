@@ -7,7 +7,6 @@ Basic midi functionality has been added after enjoying the [Music Animation Mach
 Access midi by configuring these settings fields:
 ```
 Midi Input: Enter a valid midi input device name.
-Midi Output: If this has a valid midi output device name all inputs will be echoed to it.
 Virtual Keyboard: If enabled a keyboard that mimics midi in is created.
 ```
 The `About` window will show you all your midi devices.
